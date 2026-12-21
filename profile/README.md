@@ -20,7 +20,7 @@ A selection of products and projects built by Kiroku. Add your project artwork t
 <table>
   <tr>
     <td width="300" valign="middle" align="center">
-      <img src="assets/projects/fiado.svg" alt="Logo de Fiado" width="280" height="175" />
+      <img src="assets/projects/fiado-placeholder.svg" alt="Logo de Fiado" width="280" height="175" />
     </td>
     <td valign="top">
       <h3>Fiado</h3>
@@ -31,7 +31,7 @@ A selection of products and projects built by Kiroku. Add your project artwork t
   </tr>
   <tr>
     <td width="300" valign="middle" align="center">
-      <img src="assets/projects/glu.svg" alt="Logo de Glu" width="280" height="175" />
+      <img src="assets/projects/glu-placeholder.svg" alt="Logo de Glu" width="280" height="175" />
     </td>
     <td valign="top">
       <h3>Glu</h3>
@@ -42,7 +42,7 @@ A selection of products and projects built by Kiroku. Add your project artwork t
   </tr>
   <tr>
     <td width="300" valign="middle" align="center">
-      <img src="assets/projects/ema.svg" alt="Logo de Ema" width="280" height="175" />
+      <img src="assets/projects/ema-placeholder.svg" alt="Logo de Ema" width="280" height="175" />
     </td>
     <td valign="top">
       <h3>Ema</h3>
@@ -53,7 +53,7 @@ A selection of products and projects built by Kiroku. Add your project artwork t
   </tr>
   <tr>
     <td width="300" valign="middle" align="center">
-      <img src="assets/projects/kivi.svg" alt="Logo de Kivi" width="280" height="175" />
+      <img src="assets/projects/kivi-placeholder.svg" alt="Logo de Kivi" width="280" height="175" />
     </td>
     <td valign="top">
       <h3>Kivi</h3>
@@ -64,7 +64,7 @@ A selection of products and projects built by Kiroku. Add your project artwork t
   </tr>
   <tr>
     <td width="300" valign="middle" align="center">
-      <img src="assets/projects/quill.svg" alt="Logo de Quill.md" width="280" height="175" />
+      <img src="assets/projects/quill-placeholder.svg" alt="Logo de Quill.md" width="280" height="175" />
     </td>
     <td valign="top">
       <h3>Quill.md</h3>
@@ -75,7 +75,7 @@ A selection of products and projects built by Kiroku. Add your project artwork t
   </tr>
   <tr>
     <td width="300" valign="middle" align="center">
-      <img src="assets/projects/pine.svg" alt="Logo de Pine" width="280" height="175" />
+      <img src="assets/projects/pine-placeholder.svg" alt="Logo de Pine" width="280" height="175" />
     </td>
     <td valign="top">
       <h3>Pine</h3>
@@ -86,7 +86,7 @@ A selection of products and projects built by Kiroku. Add your project artwork t
   </tr>
   <tr>
     <td width="300" valign="middle" align="center">
-      <img src="assets/projects/typefix.svg" alt="Logo de TypeFix" width="280" height="175" />
+      <img src="assets/projects/typefix-placeholder.svg" alt="Logo de TypeFix" width="280" height="175" />
     </td>
     <td valign="top">
       <h3>TypeFix</h3>
