@@ -1,19 +1,19 @@
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="180">
-        <img src="https://avatars.githubusercontent.com/u/230278793?s=400&u=417f56ca6d1ba83476bb26b7a99be9f27be9a0fb&v=4" width="150" alt="Kiroku Solutions logo" />
-      </td>
-      <td align="left">
-        <h1>KIROKU SOLUTIONS</h1>
-        <h3>Digital experiences. Engineered with purpose.</h3>
-        <p>We build digital products, software solutions, and AI-powered experiences.</p>
-        <p><strong>Quito, Ecuador</strong> · Building for a digital world</p>
-        <p><a href="https://www.kirokusolutions.com/">Website</a> · <a href="https://github.com/Kiroku-Solutions">GitHub</a></p>
-      </td>
-    </tr>
-  </table>
-</div>
+<div align="center">  <table>
+    <details>
+  <summary>
+    <img
+      src="assets/banner-front.png"
+      alt="Kiroku Solutions - Front"
+      width="100%"
+    />
+  </summary>
+
+  <img
+    src="assets/banner-back.png"
+    alt="Kiroku Solutions - Back"
+    width="100%"
+  />
+</details>
 
 ---
 
