@@ -3,18 +3,16 @@
   <summary>
     <img
       src="assets/Banner-Front.png"
-      alt="Kiroku Solutions - Front"
       width="100%"
+      alt="Kiroku Solutions"
     />
   </summary>
-
   <img
     src="assets/Banner-Back.png"
-    alt="Kiroku Solutions - Back"
     width="100%"
+    alt="Kiroku Solutions — More about us"
   />
 </details>
-
 ---
 
 ## What we do
