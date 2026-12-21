@@ -62,35 +62,42 @@ A selection of products and projects built by Kiroku. Add your project artwork t
 
 We choose technologies according to each product's goals, constraints, and architecture.
 
-### Programming languages
-<p>
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-211827?style=flat-square&logo=javascript&logoColor=F7DF1E" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-211827?style=flat-square&logo=typescript&logoColor=3178C6" />
-  <img alt="Python" src="https://img.shields.io/badge/Python-211827?style=flat-square&logo=python&logoColor=3776AB" />
-  <img alt="C%23" src="https://img.shields.io/badge/C%23-211827?style=flat-square&logo=csharp&logoColor=9B4F96" />
-  <img alt="Rust" src="https://img.shields.io/badge/Rust-211827?style=flat-square&logo=rust&logoColor=CE422B" />
+### Frontend Technologies
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" alt="Svelte">
+  <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="TailwindCSS">
 </p>
 
-### Frameworks & platforms
-<p>
-  <img alt="React" src="https://img.shields.io/badge/React-211827?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-211827?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" />
-  <img alt="Svelte" src="https://img.shields.io/badge/Svelte-211827?style=flat-square&logo=svelte&logoColor=FF3E00" />
-  <img alt=".NET" src="https://img.shields.io/badge/.NET-211827?style=flat-square&logo=dotnet&logoColor=512BD4" />
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-211827?style=flat-square&logo=nodedotjs&logoColor=5FA04E" />
+### Backend & Database
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django">
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
 </p>
 
-### Data, cloud & delivery
-<p>
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-211827?style=flat-square&logo=postgresql&logoColor=4169E1" />
-  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-211827?style=flat-square&logo=mongodb&logoColor=47A248" />
-  <img alt="Redis" src="https://img.shields.io/badge/Redis-211827?style=flat-square&logo=redis&logoColor=FF4438" />
-  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-211827?style=flat-square&logo=supabase&logoColor=3FCF8E" />
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-211827?style=flat-square&logo=docker&logoColor=2496ED" />
-  <img alt="AWS" src="https://img.shields.io/badge/AWS-211827?style=flat-square&logo=amazonaws&logoColor=FF9900" />
-  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-211827?style=flat-square&logo=githubactions&logoColor=2088FF" />
-</p>
+### Cloud & DevOps
 
+<p align="center">
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS">
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" alt="Google Cloud">
+  <img src="https://img.shields.io/badge/Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white" alt="Azure">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes">
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins">
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
+  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify">
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase">
+</p>
 ---
 
 <div align="center">
