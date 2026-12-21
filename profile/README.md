@@ -2,14 +2,14 @@
     <details>
   <summary>
     <img
-      src="assets/banner-front.png"
+      src="assets/Banner-Front.png"
       alt="Kiroku Solutions - Front"
       width="100%"
     />
   </summary>
 
   <img
-    src="assets/banner-back.png"
+    src="assets/Banner-Back.png"
     alt="Kiroku Solutions - Back"
     width="100%"
   />
