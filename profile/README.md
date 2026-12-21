@@ -1,9 +1,10 @@
-<div align="center">  
+<div align="center">
   <a href="https://kiroku-solutions.github.io/banner/">
-    <img src="assets/Banner-Front.png" width="100%"
+    <img src="assets/banner.gif" width="100%"
          alt="Kiroku Solutions: haz clic para explorar">
   </a>
 </div>
+
 ---
 
 ## What we do
