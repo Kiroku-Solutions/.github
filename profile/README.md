@@ -29,31 +29,31 @@ A selection of products and projects built by Kiroku. Add your project artwork t
 
 <table>
   <tr>
-    <td width="36%" valign="middle" align="center"><img src="assets/projects/fiado.png" alt="Fiado preview — add project image" width="100%" /></td>
+    <td width="36%" valign="middle" align="center"><img src="assets/projects/fiado-placeholder.svg" alt="Fiado preview — add project image" width="100%" /></td>
     <td width="64%" valign="top"><h3>Fiado</h3><sub>FINTECH · SaaS</sub><p>A digital product focused on helping small businesses manage and grow their operations.</p><a href="https://www.kirokusolutions.com/">Discover the project ↗</a></td>
   </tr>
   <tr>
-    <td width="36%" valign="middle" align="center"><img src="assets/projects/glu.png" alt="Glu preview — add project image" width="100%" /></td>
+    <td width="36%" valign="middle" align="center"><img src="assets/projects/glu-placeholder.svg" alt="Glu preview — add project image" width="100%" /></td>
     <td width="64%" valign="top"><h3>Glu</h3><sub>SPEECH AI · REAL-TIME</sub><p>A project exploring real-time speech technology and AI-powered communication experiences.</p><a href="https://www.kirokusolutions.com/">Discover the project ↗</a></td>
   </tr>
   <tr>
-    <td width="36%" valign="middle" align="center"><img src="assets/projects/ema.png" alt="Ema preview — add project image" width="100%" /></td>
+    <td width="36%" valign="middle" align="center"><img src="assets/projects/ema-placeholder.svg" alt="Ema preview — add project image" width="100%" /></td>
     <td width="64%" valign="top"><h3>Ema</h3><sub>HEALTHTECH · MEDICAL SOFTWARE</sub><p>A digital healthcare concept focused on medical workflows and patient-facing services.</p><a href="https://www.kirokusolutions.com/">Discover the project ↗</a></td>
   </tr>
   <tr>
-    <td width="36%" valign="middle" align="center"><img src="assets/projects/kivi.png" alt="Kivi preview — add project image" width="100%" /></td>
+    <td width="36%" valign="middle" align="center"><img src="assets/projects/kivi-placeholder.svg" alt="Kivi preview — add project image" width="100%" /></td>
     <td width="64%" valign="top"><h3>Kivi</h3><sub>CONVERSATIONAL AI · AUTOMATION</sub><p>An AI-powered WhatsApp assistant that helps businesses answer questions, manage bookings, and handle customer interactions.</p><a href="https://kivi.kirokusolutions.com/">Visit Kivi ↗</a></td>
   </tr>
   <tr>
-    <td width="36%" valign="middle" align="center"><img src="assets/projects/quill.png" alt="Quill.md preview — add project image" width="100%" /></td>
+    <td width="36%" valign="middle" align="center"><img src="assets/projects/quill-placeholder.svg" alt="Quill.md preview — add project image" width="100%" /></td>
     <td width="64%" valign="top"><h3>Quill.md</h3><sub>DEVELOPER TOOLS · OPEN SOURCE</sub><p>A Git-based, Markdown-native issue tracker that keeps project information alongside the code, with local-first workflows and Git provider integrations.</p><a href="https://github.com/Kiroku-Solutions/Quill.md">Explore repository ↗</a></td>
   </tr>
   <tr>
-    <td width="36%" valign="middle" align="center"><img src="assets/projects/pine.png" alt="Pine preview — add project image" width="100%" /></td>
+    <td width="36%" valign="middle" align="center"><img src="assets/projects/pine-placeholder.svg" alt="Pine preview — add project image" width="100%" /></td>
     <td width="64%" valign="top"><h3>Pine</h3><sub>PERSONAL FINANCE · OPEN SOURCE</sub><p>A privacy-focused personal finance application designed around local-first data and cross-platform experiences.</p><a href="https://github.com/Kiroku-Solutions/Pine">Explore repository ↗</a></td>
   </tr>
   <tr>
-    <td width="36%" valign="middle" align="center"><img src="assets/projects/typefix.png" alt="TypeFix preview — add project image" width="100%" /></td>
+    <td width="36%" valign="middle" align="center"><img src="assets/projects/typefix-placeholder.svg" alt="TypeFix preview — add project image" width="100%" /></td>
     <td width="64%" valign="top"><h3>TypeFix</h3><sub>DEVELOPER TOOLS · OPEN SOURCE</sub><p>A developer-focused utility built with Rust.</p><a href="https://github.com/Kiroku-Solutions/Typefix">Explore repository ↗</a></td>
   </tr>
 </table>
