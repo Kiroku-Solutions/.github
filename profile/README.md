@@ -1,18 +1,9 @@
-<div align="center">  <table>
-    <details>
-  <summary>
-    <img
-      src="assets/Banner-Front.png"
-      width="100%"
-      alt="Kiroku Solutions"
-    />
-  </summary>
-  <img
-    src="assets/Banner-Back.png"
-    width="100%"
-    alt="Kiroku Solutions — More about us"
-  />
-</details>
+<div align="center">  
+  <a href="https://kiroku-solutions.github.io/banner/">
+    <img src="assets/Banner-Front.png" width="100%"
+         alt="Kiroku Solutions: haz clic para explorar">
+  </a>
+</div>
 ---
 
 ## What we do
