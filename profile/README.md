@@ -37,7 +37,7 @@ A selection of products and projects built by Kiroku. Add your project artwork t
       <h3>Glu</h3>
       <sub>SPEECH AI · REAL-TIME</sub>
       <p>A project exploring real-time speech technology and AI-powered communication experiences.</p>
-      <a href="https://www.kirokusolutions.com/">Discover the project ↗</a>
+      <a href="https://glu.kirokusolutions.com/">Discover the project ↗</a>
     </td>
   </tr>
   <tr>
@@ -70,7 +70,7 @@ A selection of products and projects built by Kiroku. Add your project artwork t
       <h3>Quill.md</h3>
       <sub>DEVELOPER TOOLS · OPEN SOURCE</sub>
       <p>A Git-based, Markdown-native issue tracker that keeps project information alongside the code, with local-first workflows and Git provider integrations.</p>
-      <a href="https://github.com/Kiroku-Solutions/Quill.md">Explore repository ↗</a>
+      <a href="https://www.quillmd.landing.kirokusolutions.com/">Explore repository ↗</a>
     </td>
   </tr>
   <tr>
@@ -81,7 +81,7 @@ A selection of products and projects built by Kiroku. Add your project artwork t
       <h3>Pine</h3>
       <sub>PERSONAL FINANCE · OPEN SOURCE</sub>
       <p>A privacy-focused personal finance application designed around local-first data and cross-platform experiences.</p>
-      <a href="https://github.com/Kiroku-Solutions/Pine">Explore repository ↗</a>
+      <a href="https://pine-landing.kirokusolutions.com/">Explore repository ↗</a>
     </td>
   </tr>
   <tr>
